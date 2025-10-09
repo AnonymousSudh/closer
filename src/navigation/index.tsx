@@ -6,7 +6,6 @@ import { OTPScreen } from '../screens/onboarding/OTPScreen';
 import { HomeTabs } from './tabs';
 import { ChatScreen } from '../screens/chat/ChatScreen';
 import Login from '../screens/login/Login';
-import OtpVerification from '../screens/otpVerification/otpVerification';
 
 export type RootStackParamList = {
 	Onboarding: undefined;
@@ -24,7 +23,6 @@ export const RootNavigator: React.FC = () => {
 		<Stack.Navigator screenOptions={{ headerShown: false }}>
 			{!isAuthenticated ? (
 				<>
-					<Stack.Screen name="OtpVerification" component={OtpVerification} />
 					<Stack.Screen name="Login" component={Login} />
 					<Stack.Screen name="OTP" component={OTPScreen} />
 				</>
